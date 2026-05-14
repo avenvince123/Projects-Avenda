@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "LiveTranslator",
+    "slug": "live-voice-translator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.livetranslator",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "LiveTranslator needs microphone access to transcribe your speech in real time.",
+        "NSSpeechRecognitionUsageDescription": "LiveTranslator uses speech recognition to transcribe conversations."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      },
+      "package": "com.yourcompany.livetranslator",
+      "permissions": ["RECORD_AUDIO", "INTERNET"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow LiveTranslator to access your microphone for real-time translation."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "scheme": "livetranslator"
+  }
+}
